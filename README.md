@@ -17,12 +17,6 @@ The typeface “Typr” draws on the style of typewritten text. It is a monospac
 ![Typr specimen 1](documentation/typr_specimen_01.jpg)
 ![Typr specimen 2](documentation/typr_specimen_02.jpg)
 
-## About
-
-Design: Uli Viereck (https://www.viereck.co)
-
-As a communication designer, I develop distinctive brand identities—including logos, color palettes, visual languages, typographic concepts, and typefaces—grounded in solid brand strategy. I also design specific assets such as brochures and websites. In addition, I offer information design services, including infographics, data visualizations, and icon systems.
-
 ## Building
 
 Fonts are built automatically by GitHub Actions — take a look in the "Actions" tab for the latest build.
@@ -50,3 +44,15 @@ See [OFL.txt](OFL.txt) for the full license text.
 ## Repository Layout
 
 This font repository structure is inspired by [Unified Font Repository v0.3](https://github.com/unified-font-repository/Unified-Font-Repository), modified for the Google Fonts workflow.
+
+## About
+
+As a communication designer, I develop distinctive brand identities—including logos, color palettes, visual languages, typographic concepts, and typefaces—grounded in solid brand strategy. I also design specific assets such as brochures and websites. In addition, I offer information design services, including infographics, data visualizations, and icon systems.
+
+## Credits
+
+#Type Design
+Uli Viereck (https://www.viereck.co)
+
+#Emotional backup
+Mandy Bludovsky (https://www.bludovsky.net)
