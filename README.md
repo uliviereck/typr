@@ -58,8 +58,8 @@ The typeface “Typr” draws on the style of typewritten text. It is a monospac
 
 Don't hesitate to create images!
 
-![Typr specimen 1](documentation/typr_specimen_01.png)
-![Typr specimen 2](documentation/typr_specimen_02.png)
+![Typr specimen 1](documentation/typr_specimen_01.jpg)
+![Typr specimen 2](documentation/typr_specimen_02.jpg)
 
 ## About
 
