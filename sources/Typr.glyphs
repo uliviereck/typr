@@ -2,7 +2,7 @@
 .appVersion = "3108";
 .formatVersion = 3;
 DisplayStrings = (
-c
+"¢"
 );
 customParameters = (
 {
@@ -8274,7 +8274,7 @@ unicode = 174;
 },
 {
 glyphname = cent;
-lastChange = "2026-12-15 19:21:56 +0000";
+lastChange = "2026-12-15 19:42:34 +0000";
 layers = (
 {
 associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
@@ -8389,13 +8389,6 @@ nodes = (
 (182,48,o),
 (133,121,o),
 (133,212,cs)
-);
-},
-{
-closed = 0;
-nodes = (
-(425,317,l),
-(472,305,l)
 );
 }
 );
@@ -14988,7 +14981,7 @@ unicode = 199;
 },
 {
 glyphname = ccedilla;
-lastChange = "2026-12-15 19:21:56 +0000";
+lastChange = "2026-12-15 19:41:47 +0000";
 layers = (
 {
 layerId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
@@ -15052,13 +15045,6 @@ nodes = (
 (390,322,o),
 (379,307,o),
 (379,288,cs)
-);
-},
-{
-closed = 0;
-nodes = (
-(425,317,l),
-(472,305,l)
 );
 }
 );
