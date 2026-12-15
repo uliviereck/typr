@@ -51,10 +51,10 @@ As a communication designer, I develop distinctive brand identities—including 
 
 ## Credits
 
-**Type Design**
-Uli Viereck
+**Type Design**\
+Uli Viereck\
 www.viereck.co
 
-**Emotional backup**
-Mandy Bludovsky
+**Emotional backup**\
+Mandy Bludovsky\
 www.bludovsky.net
