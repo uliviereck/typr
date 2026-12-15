@@ -54,3 +54,6 @@ As a communication designer, I develop distinctive brand identities—including 
 **Type Design**\
 Uli Viereck\
 www.viereck.co
+
+## Sponsorship
+Like to support my work?
