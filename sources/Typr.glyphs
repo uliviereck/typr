@@ -1,6 +1,6 @@
 {
+.appVersion = "3108";
 .formatVersion = 3;
-familyName = Typr;
 customParameters = (
 {
 name = glyphOrder;
@@ -254,6 +254,8 @@ partialdiff
 );
 }
 );
+date = "2026-12-15 19:09:02 +0000";
+familyName = Typr;
 featurePrefixes = (
 {
 code = "###
@@ -282,7 +284,7 @@ languagesystem grek dflt;
 # Lookup definitions
 #
 ";
-tag = Languagesystems;
+name = xxxx;
 }
 );
 fontMaster = (
@@ -371,7 +373,7 @@ value = 100;
 );
 guides = (
 {
-position = "{0, 250}";
+pos = (0,250);
 }
 );
 id = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
@@ -386,12 +388,12 @@ pos = 570;
 pos = -238;
 },
 {
-pos = 0;
 },
 {
 pos = 424;
 }
 );
+name = Regular;
 }
 );
 glyphs = (
@@ -426,10 +428,24 @@ width = 568;
 },
 {
 glyphname = NULL;
+lastChange = "2026-12-15 19:08:52 +0000";
+layers = (
+{
+layerId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
+width = 600;
+}
+);
 unicode = 0;
 },
 {
 glyphname = CR;
+lastChange = "2026-12-15 19:08:52 +0000";
+layers = (
+{
+layerId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
+width = 600;
+}
+);
 unicode = 13;
 },
 {
@@ -449,20 +465,24 @@ layers = (
 hints = (
 {
 horizontal = 1;
-place = (-14,47);
+place = (-14, 47);
+place = (-14, 47);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (391,47);
+place = (391, 47);
+place = (391, 47);
 type = Stem;
 },
 {
-place = (54,53);
+place = (54, 53);
+place = (54, 53);
 type = Stem;
 },
 {
-place = (461,53);
+place = (461, 53);
+place = (461, 53);
 type = Stem;
 }
 );
@@ -572,6 +592,7 @@ unicode = 110;
 glyphname = b;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -676,6 +697,7 @@ unicode = 98;
 glyphname = a;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -753,7 +775,7 @@ width = 568;
 guides = (
 {
 angle = 90;
-position = "{-550, 0}";
+pos = (-550,0);
 }
 );
 layerId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
@@ -838,6 +860,7 @@ unicode = 97;
 glyphname = i;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 width = 568;
@@ -887,6 +910,7 @@ unicode = 105;
 glyphname = e;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -980,6 +1004,7 @@ unicode = 101;
 glyphname = u;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -1137,6 +1162,7 @@ unicode = 104;
 glyphname = m;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -1288,6 +1314,7 @@ unicode = 109;
 glyphname = r;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -1416,6 +1443,7 @@ unicode = 114;
 glyphname = g;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -1720,6 +1748,7 @@ unicode = 124;
 glyphname = f;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -1821,6 +1850,7 @@ unicode = 102;
 glyphname = s;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -1944,6 +1974,7 @@ unicode = 115;
 glyphname = t;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -2231,6 +2262,7 @@ unicode = 108;
 glyphname = k;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -2313,6 +2345,7 @@ unicode = 107;
 glyphname = z;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -2472,6 +2505,7 @@ unicode = 113;
 glyphname = j;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -2588,6 +2622,7 @@ unicode = 106;
 glyphname = y;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -2712,6 +2747,7 @@ unicode = 121;
 glyphname = w;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -2793,6 +2829,7 @@ unicode = 119;
 glyphname = x;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -2889,6 +2926,7 @@ unicode = 120;
 glyphname = H;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 width = 568;
@@ -2939,6 +2977,7 @@ unicode = 72;
 glyphname = O;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -3026,6 +3065,7 @@ unicode = 79;
 glyphname = A;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -3137,47 +3177,57 @@ layers = (
 hints = (
 {
 horizontal = 1;
-place = (0,46);
+place = (0, 46);
+place = (0, 46);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (0,180);
+place = (0, 180);
+place = (0, 180);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (272,44);
+place = (272, 44);
+place = (272, 44);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (394,176);
+place = (394, 176);
+place = (394, 176);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (524,46);
+place = (524, 46);
+place = (524, 46);
 type = Stem;
 },
 {
-place = (41,159);
+place = (41, 159);
+place = (41, 159);
 type = Stem;
 },
 {
-place = (150,50);
+place = (150, 50);
+place = (150, 50);
 type = Stem;
 },
 {
-place = (361,42);
+place = (361, 42);
+place = (361, 42);
 type = Stem;
 },
 {
-place = (489,47);
+place = (489, 47);
+place = (489, 47);
 type = Stem;
 },
 {
-place = (497,47);
+place = (497, 47);
+place = (497, 47);
 type = Stem;
 }
 );
@@ -3314,6 +3364,7 @@ unicode = 68;
 glyphname = C;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -3405,40 +3456,47 @@ layers = (
 hints = (
 {
 horizontal = 1;
-place = (-14,50);
+place = (-14, 50);
+place = (-14, 50);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (0,21);
+place = (0, 21);
 target = up;
 type = BottomGhost;
 },
 {
 horizontal = 1;
-place = (227,46);
+place = (227, 46);
+place = (227, 46);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (388,182);
+place = (388, 182);
+place = (388, 182);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (534,50);
+place = (534, 50);
+place = (534, 50);
 type = Stem;
 },
 {
-place = (49,54);
+place = (49, 54);
+place = (49, 54);
 type = Stem;
 },
 {
-place = (471,47);
+place = (471, 47);
+place = (471, 47);
 type = Stem;
 },
 {
-place = (471,48);
+place = (471, 48);
+place = (471, 48);
 type = Stem;
 }
 );
@@ -3506,6 +3564,7 @@ unicode = 71;
 glyphname = B;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -3662,6 +3721,7 @@ unicode = 76;
 glyphname = F;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -3834,6 +3894,7 @@ unicode = 75;
 glyphname = N;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -3914,6 +3975,7 @@ unicode = 78;
 glyphname = R;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -4025,6 +4087,7 @@ unicode = 82;
 glyphname = T;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -4184,6 +4247,7 @@ unicode = 90;
 glyphname = Q;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -4650,6 +4714,7 @@ unicode = 44;
 glyphname = adieresis;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -5044,6 +5109,7 @@ unicode = 252;
 glyphname = Adieresis;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -5451,6 +5517,7 @@ nodes = (
 width = 568;
 },
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -5816,6 +5883,7 @@ unicode = 57;
 glyphname = six;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -6348,6 +6416,7 @@ unicode = 61;
 glyphname = exclam;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -6493,6 +6562,7 @@ unicode = 63;
 glyphname = quotedbl;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -6592,6 +6662,7 @@ unicode = 34;
 glyphname = numbersign;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -6695,6 +6766,7 @@ unicode = 35;
 glyphname = at;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -6954,6 +7026,7 @@ unicode = 36;
 glyphname = Euro;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -7584,6 +7657,7 @@ unicode = 92;
 glyphname = quoteleft;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -7655,6 +7729,7 @@ unicode = 8216;
 glyphname = quoteright;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -7726,6 +7801,7 @@ unicode = 8217;
 glyphname = quotedblleft;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -7849,6 +7925,7 @@ unicode = 8220;
 glyphname = quotedblright;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -7972,6 +8049,7 @@ unicode = 8221;
 glyphname = quotesinglbase;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -8043,6 +8121,7 @@ unicode = 8218;
 glyphname = quotedblbase;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -8418,6 +8497,7 @@ unicode = 174;
 glyphname = cent;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -8565,6 +8645,7 @@ unicode = 162;
 glyphname = yen;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -9053,6 +9134,7 @@ unicode = 166;
 glyphname = ellipsis;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -9203,6 +9285,7 @@ unicode = 183;
 glyphname = exclamdown;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -9782,6 +9865,7 @@ unicode = 178;
 glyphname = threesuperior;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -12335,6 +12419,7 @@ unicode = 164;
 glyphname = fi;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 width = 568;
@@ -12718,6 +12803,7 @@ unicode = 195;
 glyphname = Aring;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -12865,6 +12951,7 @@ unicode = 197;
 glyphname = AE;
 layers = (
 {
+associatedMasterId = "C7AE3A54-6F3F-4165-BF85-B0E269927DCB";
 layerId = "FDB101DE-63D8-4DC0-A95C-25118EFAC3C8";
 name = "New Layer";
 shapes = (
@@ -16683,9 +16770,9 @@ nodes = (
 (352.047,458.108,o),
 (378.67,458.108,cs),
 (406.279,458.108,o),
-(426.,480.466,o),
-(426.,504.768,cs),
-(426.,565.038,o),
+(426,480.466,o),
+(426,504.768,cs),
+(426,565.038,o),
 (326.41,585.452,o),
 (279.079,585.452,cs),
 (227.805,585.452,o),
@@ -16706,10 +16793,14 @@ width = 568;
 unicode = 8706;
 }
 );
-kerningLTR = {
-"C7AE3A54-6F3F-4165-BF85-B0E269927DCB" = {
+instances = (
+{
+instanceInterpolations = {
+"C7AE3A54-6F3F-4165-BF85-B0E269927DCB" = 1;
 };
-};
+name = Regular;
+}
+);
 metrics = (
 {
 type = ascender;
