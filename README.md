@@ -51,8 +51,8 @@ As a communication designer, I develop distinctive brand identities—including 
 
 ## Credits
 
-### H3 Type Design
+**Type Design**
 Uli Viereck (https://www.viereck.co)
 
-## H2 Emotional backup
+**Emotional backup**
 Mandy Bludovsky (https://www.bludovsky.net)
