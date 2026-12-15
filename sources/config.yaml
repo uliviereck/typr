@@ -28,7 +28,7 @@ familyName: "Typr"
 # buildVariable: false
 # buildStatic: true
 # buildTTF: true
-buildOTF: false
+# buildOTF: false
 # buildSmallCap: false
 
 # The next flags control autohinting.
