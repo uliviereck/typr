@@ -15,8 +15,6 @@
 
 The typeface “Typr” draws on the style of typewritten text. It is a monospaced font that offers a fresh take on a classic typewriter typeface: the “Remington”. It can be used in any context where a technical or nostalgic aesthetic is desired.
 
-Don't hesitate to create images!
-
 ![Typr specimen 1](documentation/typr_specimen_01.jpg)
 ![Typr specimen 2](documentation/typr_specimen_02.jpg)
 
