@@ -52,7 +52,9 @@ As a communication designer, I develop distinctive brand identities—including 
 ## Credits
 
 **Type Design**
-Uli Viereck (https://www.viereck.co)
+Uli Viereck
+www.viereck.co
 
 **Emotional backup**
-Mandy Bludovsky (https://www.bludovsky.net)
+Mandy Bludovsky
+www.bludovsky.net
