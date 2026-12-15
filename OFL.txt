@@ -1,4 +1,4 @@
-Copyright 2026 Uli Viereck (https://github.com/uliviereck/typr)
+Copyright 2026 The Typr.Git Project Authors (https://github.com/uliviereck/typr.git)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
