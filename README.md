@@ -56,4 +56,6 @@ Uli Viereck\
 www.viereck.co
 
 ## Sponsorship
-Like to support my work?
+
+Like to support my work?\
+Look at [https://uliviereck.github.io/typr](https://github.com/sponsors/accounts)
